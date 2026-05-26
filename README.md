@@ -79,8 +79,8 @@ chest_xray/
 ## 1) Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/Akshit-08/Hybrid-QCNN-Pneumonia-Detection.git
+cd Hybrid-QCNN-Pneumonia-Detection
 ```
 
 ---
